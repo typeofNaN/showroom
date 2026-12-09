@@ -65,6 +65,11 @@ const locale: I18nType.Schema = {
       drawOfficialSeal: '画公章',
       gobang: '五子棋',
       scratchCard: '刮刮乐',
+      flowerBloom: '花朵绽放',
+      countDown: '倒计时',
+      waterRipple: '水波涟漪',
+      particlesBg: '动态粒子背景',
+      searchlight: '探照灯',
     },
     github: {
       _value: 'Github',
@@ -77,6 +82,19 @@ const locale: I18nType.Schema = {
       imageClassification: '图像分类',
       textRecognition: '文字识别',
       handLandmarks: '手部关键点',
+    },
+    echarts: {
+      _value: 'ECharts',
+      bar: '柱状图',
+      pie: '饼图',
+      tree: '关系树图',
+      line: '动态折线图'
+    },
+    threejs: {
+      _value: 'Three.js',
+      rubiksCube: '3D魔方',
+      particleEarth: '粒子星球',
+      waveGrid: '3D波浪网格'
     },
     plugin: {
       _value: '插件',

@@ -31,6 +31,8 @@ stats.html
 *.sln
 *.sw?
 
+.workbuddy
+
 /src/typings/components.d.ts
 # package-lock.json
 # yarn.lock

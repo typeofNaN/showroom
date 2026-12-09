@@ -67,6 +67,11 @@ const locale: I18nType.Schema = {
       drawOfficialSeal: 'Draw official Seal',
       gobang: 'Gobang',
       scratchCard: 'Scratch Card',
+      flowerBloom: 'Flower Bloom',
+      countDown: 'Countdown',
+      waterRipple: 'Water Ripple',
+      particlesBg: 'Particle Background',
+      searchlight: 'Searchlight',
     },
     github: {
       _value: 'Github',
@@ -79,6 +84,19 @@ const locale: I18nType.Schema = {
       imageClassification: 'Image Classification',
       textRecognition: 'Text Recognition',
       handLandmarks: 'Hand Landmarks',
+    },
+    echarts: {
+      _value: 'ECharts',
+      bar: 'Bar Chart',
+      pie: 'Pie Chart',
+      tree: 'Tree Chart',
+      line: 'Dynamic Line Chart'
+    },
+    threejs: {
+      _value: 'Three.js',
+      rubiksCube: '3D Cube',
+      particleEarth: 'Particle Earth',
+      waveGrid: '3D Wave Grid'
     },
     plugin: {
       _value: 'Plugin',

@@ -381,6 +381,24 @@ declare namespace I18nType {
         drawOfficialSeal: string
         gobang: string
         scratchCard: string
+        flowerBloom: string
+        countDown: string
+        waterRipple: string
+        particlesBg: string
+        searchlight: string
+      }
+      echarts: {
+        _value: string
+        bar: string
+        pie: string
+        tree: string
+        line: string
+      }
+      threejs: {
+        _value: string
+        rubiksCube: string
+        particleEarth: string
+        waveGrid: string
       }
       github: {
         _value: string

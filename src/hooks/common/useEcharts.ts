@@ -1,6 +1,6 @@
 import { computed, effectScope, nextTick, onScopeDispose, ref, watch } from 'vue'
 import * as echarts from 'echarts/core'
-import { BarChart, GaugeChart, LineChart, PictorialBarChart, PieChart, RadarChart, ScatterChart } from 'echarts/charts'
+import { BarChart, GaugeChart, LineChart, PictorialBarChart, PieChart, RadarChart, ScatterChart, TreeChart } from 'echarts/charts'
 import type {
   BarSeriesOption,
   GaugeSeriesOption,
@@ -8,7 +8,8 @@ import type {
   PictorialBarSeriesOption,
   PieSeriesOption,
   RadarSeriesOption,
-  ScatterSeriesOption
+  ScatterSeriesOption,
+  TreeSeriesOption
 } from 'echarts/charts'
 import {
   DatasetComponent,
@@ -40,6 +41,7 @@ export type ECOption = echarts.ComposeOption<
   | PictorialBarSeriesOption
   | RadarSeriesOption
   | GaugeSeriesOption
+  | TreeSeriesOption
   | TitleComponentOption
   | LegendComponentOption
   | TooltipComponentOption
@@ -63,6 +65,7 @@ echarts.use([
   PictorialBarChart,
   RadarChart,
   GaugeChart,
+  TreeChart,
   LabelLayout,
   UniversalTransition,
   CanvasRenderer
